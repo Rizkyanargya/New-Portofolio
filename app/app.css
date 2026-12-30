@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource-variable/inter";
+@import "@fontsource/space-mono/400.css";
+@import "@fontsource/space-mono/700.css";
+
+@theme {
+  --color-ink: #111111;
+  --color-paper: #F5F5F0;
+  --color-lime: #C6FF00;
+  --color-muted: #5C5C5C;
+  --color-muted-dark: #A3A3A3;
+  --color-purple: #8B5CF6;
+  --color-purple-text: #6D28D9;
+  --color-orange: #FF6B35;
+  --color-gray: #858585;
+
+  --font-display: "Space Grotesk Variable", "Space Grotesk", sans-serif;
+  --font-sans: "Inter Variable", "Inter", sans-serif;
+  --font-mono: "Space Mono", monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+}
